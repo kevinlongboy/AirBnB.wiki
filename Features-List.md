@@ -10,14 +10,14 @@
 
 ## Spots
 
-Spots feature allows users the ability to view spots that are available for booking, and allows Hosts the ability to manage their own listings.  
+_Spots_ feature allows users the ability to view spots that are available for booking, and allows Hosts the ability to manage their own listings.  
 
 
 *** 
 
 ## Reviews
 
-Reviews feature allows users the ability write reviews for a spot, as well as read reviews written by other users. 
+_Reviews_ feature allows users the ability write reviews for a spot, as well as read reviews written by other users. 
 
 
 *** 
@@ -26,9 +26,9 @@ Reviews feature allows users the ability write reviews for a spot, as well as re
 
 ### Bookings
 
-Bookings feature will allow users the ability to book and manage reservations for available spots.
+_Bookings_ feature will allow users the ability to book and manage reservations for available spots.
 
 ### Images
 
-Images feature will allow Hosts the ability to post and manage images of any spots they are currently listing. Images feature will also allow Guests the ability to share pictures of their experiences from any of their previous stays.
+_Images_ feature will allow Hosts the ability to post and manage images of any spots they are currently listing. Images feature will also allow Guests the ability to share pictures of their experiences from any of their previous stays.
 
