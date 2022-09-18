@@ -11,6 +11,9 @@
 ## Spots
 
 _Spots_ feature allows users the ability to view spots that are available for booking, and allows Hosts the ability to manage their own listings.
+_Host_
+* User
+_Guest_
 * User
 
 
