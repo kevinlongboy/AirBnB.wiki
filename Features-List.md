@@ -1,9 +1,9 @@
 # Details on the app's features.
 
 ## Contents
-1. Spots
-2. Reviews
-3. Future Features
+1. [`Spots`](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#spots)
+2. [`Reviews`](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#reviews)
+3. [`Future Features`](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#future-features)
 
 
 *** 
