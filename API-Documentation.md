@@ -1,1 +1,2 @@
-API routes to interact with the database.
+API routes used to interact with the database.
+
