@@ -17,7 +17,7 @@ _Spots_ feature allows users the ability to view spots that are available for bo
 
 ## Reviews
 
-_Reviews_ feature allows users the ability write reviews for a spot, as well as read reviews written by other users. 
+_Reviews_ feature allows users the ability write a review for a spot, as well as read reviews written by other users. 
 
 
 *** 
