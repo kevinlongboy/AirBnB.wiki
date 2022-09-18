@@ -1,7 +1,7 @@
 # API routes used to interact with the database.
 
 ## Contents
-1. [Session](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#session)
+1. [`Session`](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#session)
 2. [User](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#users)
 3. [Spots](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#spots)
 4. [Reviews](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#reviews)
