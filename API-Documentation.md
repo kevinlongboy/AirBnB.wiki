@@ -2,13 +2,13 @@
 
 ## Contents
 1. [Session](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#session)
-2. [User](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation/_edit#users)
-3. [Spots](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation/_edit#spots)
-4. [Reviews](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation/_edit#reviews)
-5. [Bookings](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation/_edit#bookings)
+2. [User](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#user)
+3. [Spots](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#spots)
+4. [Reviews](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#reviews)
+5. [Bookings](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#bookings)
 6. [Spot-Images
-](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation/_edit#spot-imagesimageid)
-7. [Review-Images](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation/_edit#review-imagesimageid)
+](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#spot-imagesimageid)
+7. [Review-Images](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#review-imagesimageid)
 
 _note: all routes are prepended with 'api/'_
 
