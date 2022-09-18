@@ -30,5 +30,5 @@ _Bookings_ feature will allow users the ability to book and manage reservations 
 
 ### Images
 
-_Images_ feature will allow Hosts the ability to post and manage images of any spots they are currently listing. Images feature will also allow Guests the ability to share pictures of their experiences from any of their previous stays.
+_Images_ feature will allow Hosts the ability to post and manage images of any spots they are currently listing. _Images_ feature will also allow Guests the ability to share pictures of their experiences from any of their previous stays.
 
