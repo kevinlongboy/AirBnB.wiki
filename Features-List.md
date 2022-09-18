@@ -10,7 +10,8 @@
 
 ## Spots
 
-_Spots_ feature allows users the ability to view spots that are available for booking, and allows Hosts the ability to manage their own listings.  
+_Spots_ feature allows users the ability to view spots that are available for booking, and allows Hosts the ability to manage their own listings.
+* User
 
 
 *** 
@@ -18,6 +19,7 @@ _Spots_ feature allows users the ability to view spots that are available for bo
 ## Reviews
 
 _Reviews_ feature allows users the ability write a review for a spot, as well as read reviews written by other users. 
+* User
 
 
 *** 
