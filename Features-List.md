@@ -10,7 +10,7 @@
 
 ## Spots
 
-Spots feature allows users the ability to view spots available for bookings, and allows Hosts the ability to manage their own listings.  
+Spots feature allows users the ability to view spots that are available for booking, and allows Hosts the ability to manage their own listings.  
 
 
 *** 
