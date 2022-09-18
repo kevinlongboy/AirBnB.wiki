@@ -30,5 +30,5 @@ Bookings feature will allow a user to book and manage reservations for available
 
 ### Images
 
-Images feature will allow a user to post images of any spots they are currently hosting, as well as allow a user to share pictures from their experiences during a previous stay. 
+Images feature will allow a user to post and manage images of any spots they are currently hosting. Images feature will also allow a user to share pictures of their experiences from any of their previous stays.
 
