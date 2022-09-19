@@ -37,8 +37,17 @@ _Reviews_ feature allows users the ability write a review for a spot, as well as
 ### Bookings
 
 _Bookings_ feature will allow users the ability to book and manage reservations for available spots.
+* All Users will be able to view existing bookings for a spot.
+* Host-users will be able to view existing bookings for their own spot-listings.
+* All verified Guest-users will be able to creating a booking for any available spot.
+* All verified Guest-users will be able to edit any existing booking.
+* All verified Guest-users will be able to delete any existing booking.
+
 
 ### Images
 
 _Images_ feature will allow Hosts the ability to post and manage images of any spots they are currently listing. _Images_ feature will also allow Guests the ability to share pictures of their experiences from any of their previous stays.
-
+* All Host-users will be able to post an image to any of their available spot-listings.
+* All Host-users will be able to delete an image from any of their available spot-listings.
+* All Guest-users will be able to post an image to any review they've previously posted.
+* All Guest-users will be able to delete an image from any review they've previously posted.
