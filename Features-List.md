@@ -24,9 +24,9 @@ _Spots_ feature allows users the ability to view spots that are available for bo
 
 _Reviews_ feature allows users the ability write a review for a spot, as well as read reviews written by other users. 
 * All Users are able to view all reviews for a given spot.
-* All Users are able to view all reviews they've written.
-* All Users are able to edit any review they've posted previously.
-* All Users are able to delete any review they've posted previously.
+* All Users are able to view all reviews they've previously posted.
+* All Users are able to edit any review they've previously posted.
+* All Users are able to delete any review they've previously posted.
 
 
 
