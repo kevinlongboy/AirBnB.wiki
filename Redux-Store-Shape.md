@@ -1,1 +1,6 @@
-Pseudo code for the Redux store state.
+# Pseudo code for the Redux store state.
+
+```js
+Store = {
+}
+```
