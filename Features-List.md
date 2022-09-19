@@ -11,10 +11,8 @@
 ## Spots
 
 _Spots_ feature allows users the ability to view spots that are available for booking, and allows Hosts the ability to manage their own listings.
-_Host_
-* User
-_Guest_
-* User
+* All Users are able to view all spots and the spot's respective details.
+* Host-users are able to create spot for booking.
 
 
 *** 
@@ -22,7 +20,11 @@ _Guest_
 ## Reviews
 
 _Reviews_ feature allows users the ability write a review for a spot, as well as read reviews written by other users. 
-* User
+* All Users are able to view all reviews for a given spot.
+* All Users are able to view all reviews they've written.
+* All Users are able to edit any review they've posted previously.
+* All Users are able to delete any review they've posted previously.
+
 
 
 *** 
