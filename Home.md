@@ -4,6 +4,7 @@
 API routes used to interact with the database.
 
 ## [Citations](https://github.com/kevinlongboy/AirBnB/wiki/Citations)
+A special thanks and shoutout to those who made CraneBnB what it is today 🥲
 
 ## [DataBase Schema](https://github.com/kevinlongboy/AirBnB/wiki/Database-Schema)
 Schema of the SQLite3 database.
