@@ -1,4 +1,4 @@
-**Details on the app's features.**
+_Details on the app's features._
 
 ## Contents
 1. [Spots](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#spots)
