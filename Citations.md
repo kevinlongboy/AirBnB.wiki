@@ -32,16 +32,16 @@ _Werk_
 
 ## Spots
 _Frasier IRL_
-* [Olson Kundig Architecture](https://olsonkundig.com/projects/queen-anne-house/): visit Frasier's Queen Anne Condo
-* [1632 77th Ave, via Redfin](https://www.redfin.com/WA/Medina/1632-77th-Ave-NE-98039/home/252681): visit Niles' Medina Mansion
-* [Joesph Arnold Lofts](https://thejoeseattle.com/): visit Daphne's Belltown Loft
-* [Broadstone Vin](https://broadstonevin.com/): visit Roz's Ballard Apartment
-* [1541 Grand Ave, via Zillow](https://www.zillow.com/homedetails/1541-Grand-Ave-Seattle-WA-98122/48957335_zpid/): visit Martin's Madrona House
-* [Courtyard Seattle by Marriott](https://www.marriott.com/en-us/hotels/seacd-courtyard-seattle-downtown-lake-union/overview/): visit Lilith's South Lake Union Suite
-* [801 2nd Avenue N, via Trulia](https://www.trulia.com/p/wa/seattle/801-2nd-ave-n-400-seattle-wa-98109--2578025110): visit Gil's Capitol Hill Abode
-* [Sentral](https://sentral.com/seattle/first-hill?utm_source=costar&utm_medium=ILS&utm_campaign=first-hill): visit Noel's Chinatown-International Room
-* [Bell Jackson Street](https://www.belljacksonstreet.com/): visit Bulldog's SoDo Shared Space
-* [2371 Franklin, via ApartmentHomeLiving](https://www.apartmenthomeliving.com/apartment-finder/2371-Franklin-Seattle-WA-98102-1925186): visit Gertrude's Eastlake Flat
+* [Olson Kundig Architecture](https://olsonkundig.com/projects/queen-anne-house/): visit Frasier's _Queen Anne Condo_
+* [1632 77th Ave, via Redfin](https://www.redfin.com/WA/Medina/1632-77th-Ave-NE-98039/home/252681): visit Niles' _Medina Mansion_
+* [Joesph Arnold Lofts](https://thejoeseattle.com/): visit Daphne's _Belltown Loft_
+* [Broadstone Vin](https://broadstonevin.com/): visit _Roz's Ballard Apartment_
+* [1541 Grand Ave, via Zillow](https://www.zillow.com/homedetails/1541-Grand-Ave-Seattle-WA-98122/48957335_zpid/): visit Martin's _Madrona House_
+* [Courtyard Seattle by Marriott](https://www.marriott.com/en-us/hotels/seacd-courtyard-seattle-downtown-lake-union/overview/): visit Lilith's _South Lake Union Suite_
+* [801 2nd Avenue N, via Trulia](https://www.trulia.com/p/wa/seattle/801-2nd-ave-n-400-seattle-wa-98109--2578025110): visit Gil's _Capitol Hill Abode_
+* [Sentral](https://sentral.com/seattle/first-hill?utm_source=costar&utm_medium=ILS&utm_campaign=first-hill): visit Noel's _Chinatown-International Room_
+* [Bell Jackson Street](https://www.belljacksonstreet.com/): visit Bulldog's _SoDo Shared Space_
+* [2371 Franklin, via ApartmentHomeLiving](https://www.apartmenthomeliving.com/apartment-finder/2371-Franklin-Seattle-WA-98102-1925186): visit Gertrude's _Eastlake Flat_
 
 
 ***
