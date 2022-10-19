@@ -22,10 +22,10 @@ _It's not who you know_
 ## Tools
 _Werk_
 * [Canva](https://www.canva.com/): used to create branding and logos
-* [ezGIF](https://ezgif.com/webp-to-gif): used to convert .webp to .gif
 * [Favicon.io](https://favicon.io/): used to create favicon 
 * [DansTools](https://www.rgbtohex.net/): used to convert RGB to HEX
 * [Image Color Finder](https://imagecolorfinder.com/): used to find the exact color for any given element on a webpage
+* [ezGIF](https://ezgif.com/webp-to-gif): used to convert .webp to .gif
 
 
 ***
@@ -42,7 +42,6 @@ _Frasier IRL_
 * [Sentral](https://sentral.com/seattle/first-hill?utm_source=costar&utm_medium=ILS&utm_campaign=first-hill): Visit Noel's Chinatown-International Room
 * [Bell Jackson Street](https://www.belljacksonstreet.com/): Visit Bulldog's SoDo Shared Space
 * [2371 Franklin, via ApartmentHomeLiving](https://www.apartmenthomeliving.com/apartment-finder/2371-Franklin-Seattle-WA-98102-1925186): Visit Gertrude's Eastlake Flat
-
 
 
 ***
