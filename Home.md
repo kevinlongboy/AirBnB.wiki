@@ -3,7 +3,7 @@
 ## [API Documentation](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation)
 API routes used to interact with the database.
 
-## Citations
+## [Citations](https://github.com/kevinlongboy/AirBnB/wiki/Citations)
 
 ## [DataBase Schema](https://github.com/kevinlongboy/AirBnB/wiki/Database-Schema)
 Schema of the SQLite3 database.
