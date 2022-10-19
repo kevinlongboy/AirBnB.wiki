@@ -1,7 +1,7 @@
 _Schema of the SQLite3 database._
 
 
-**
+***
 
 Rendered via https://dbdiagram.io/home.
 
