@@ -32,16 +32,16 @@ _Werk_
 
 ## Spots
 _Frasier IRL_
-* [Queen Anne Condo](https://olsonkundig.com/projects/queen-anne-house/): 
-* [Medina Mansion]:
-* [Belltown Loft]: 
-* [Ballard Apartment]: 
-* [Madrona House]: 
-* [South Lake Union Suite]: 
-* [Capitol Hill Abode]: 
-* [Chinatown-International Room]: 
-* [SoDo Shared Space]: 
-* [Eastlake Flat]: 
+* [Olson Kundig Architecture](https://olsonkundig.com/projects/queen-anne-house/): visit Frasier's Queen Anne Condo
+* [1632 77th Ave via Redfin](https://www.redfin.com/WA/Medina/1632-77th-Ave-NE-98039/home/252681): visit Niles' Medina Mansion
+* [Joesph Arnold Lofts](https://thejoeseattle.com/): visit Daphne's Belltown Loft
+* [Broadstone Vin](https://broadstonevin.com/): visit Roz's Ballard Apartment
+* [1541 Grand Ave via Zillow](https://www.zillow.com/homedetails/1541-Grand-Ave-Seattle-WA-98122/48957335_zpid/): Visit Martin's Madrona House
+* [Marriott](https://www.marriott.com/en-us/hotels/seacd-courtyard-seattle-downtown-lake-union/overview/): Visit Lilith's South Lake Union Suite
+* [801 2nd Avenue N via Trulia](https://www.trulia.com/p/wa/seattle/801-2nd-ave-n-400-seattle-wa-98109--2578025110): Visit Gil's Capitol Hill Abode
+* [Sentral](https://sentral.com/seattle/first-hill?utm_source=costar&utm_medium=ILS&utm_campaign=first-hill): Visit Noel's Chinatown-International Room
+* [Bell Jackson Street](https://www.belljacksonstreet.com/): Visit Bulldog's SoDo Shared Space
+* [2371 Franklin via ApartmentHomeLiving]: Visit Gertrude's Eastlake Flat
 
 
 
