@@ -25,9 +25,9 @@ _Werk_
 * [Canva](https://www.canva.com/): used to create branding and logos
 * [Favicon.io](https://favicon.io/): used to create favicon
 * [DansTools](https://www.rgbtohex.net/): used to convert RGB to HEX
-* [Image Color Finder](https://imagecolorfinder.com/): used to find the exact color for any given element on a webpage
-* [GIPHY](https://giphy.com/create/gifmaker): used to convert .mov to .gif files
-* [ezGIF](https://ezgif.com/webp-to-gif): used to convert .webp to .gif files
+* [Image Color Finder](https://imagecolorfinder.com/): used to find the exact color code for any given element on a webpage
+* [GIPHY](https://giphy.com/create/gifmaker): used to convert .mov files to .gif
+* [ezGIF](https://ezgif.com/webp-to-gif): used to convert .webp files to .gif
 
 
 ***
