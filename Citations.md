@@ -4,7 +4,7 @@ _A special thanks and shoutout to those who made CraneBnB what it is today 🥲_
 ***
 
 ## Contents
-1. [Reference](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#spots)
+1. [Reference](https://github.com/kevinlongboy/AirBnB/wiki/Citations#reference)
 2. [Tools](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#reviews)
 3. [Tools](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#future-features)
 3. [Tools](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#future-features)
