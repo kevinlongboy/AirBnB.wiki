@@ -14,7 +14,7 @@ _A special thanks and shoutout to those who made CraneBnB what it is today 🥲_
 
 ## Reference
 _It's not who you know_
-* [Flavio Copes](https://flaviocopes.com/express-validate-input/)
+* [Flavio Copes](https://flaviocopes.com/express-validate-input/): a helpful summation of the express-validator middleware
 
 
 ***
