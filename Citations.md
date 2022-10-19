@@ -1,4 +1,7 @@
-A special thanks and shoutout to those who made CraneBnB what it is today 🥲
+_A special thanks and shoutout to those who made CraneBnB what it is today 🥲_
+
+
+***
 
 ## Spots
 
