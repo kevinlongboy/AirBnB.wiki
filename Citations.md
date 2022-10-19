@@ -14,6 +14,7 @@ _A special thanks and shoutout to those who made CraneBnB what it is today 🥲_
 
 ## Reference
 _It's not who you know_
+* [Urbane](https://mapurbane.tumblr.com/): maps from the locals' perspective
 * [Flavio Copes](https://flaviocopes.com/express-validate-input/): a helpful guide used to navigate the express-validator middleware
 
 
