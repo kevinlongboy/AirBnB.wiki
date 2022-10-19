@@ -1,4 +1,7 @@
-# API routes used to interact with the database.
+_API routes used to interact with the database._
+
+
+***
 
 ## Contents
 1. [Session](https://github.com/kevinlongboy/AirBnB/wiki/API-Documentation#session)
