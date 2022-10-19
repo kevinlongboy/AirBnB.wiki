@@ -14,29 +14,40 @@ _A special thanks and shoutout to those who made CraneBnB what it is today 🥲_
 
 ## Reference
 _It's not who you know_
-* [Flavio Copes](https://flaviocopes.com/express-validate-input/): a helpful summation of the express-validator middleware
+* [Flavio Copes](https://flaviocopes.com/express-validate-input/): a helpful guide used to navigate the express-validator middleware
 
 
 ***
 
 ## Tools
 _Werk_
-* https://www.canva.com/
-* https://ezgif.com/webp-to-gif
-* https://favicon.io/favicon-converter/
-* https://www.rgbtohex.net/
-* https://imagecolorfinder.com/
+* [Canva](https://www.canva.com/): used to create branding and logos
+* [ezGIF](https://ezgif.com/webp-to-gif): used to convert .webp to .gif
+* [Favicon.io](https://favicon.io/): used to create favicon 
+* [DansTools](https://www.rgbtohex.net/): used to convert RGB to HEX
+* [Image Color Finder](https://imagecolorfinder.com/): used to find the exact color for any given element on a webpage
 
 
 ***
 
 ## Spots
 _Frasier IRL_
+* [Queen Anne Condo](https://olsonkundig.com/projects/queen-anne-house/): 
+* [Medina Mansion]:
+* [Belltown Loft]: 
+* [Ballard Apartment]: 
+* [Madrona House]: 
+* [South Lake Union Suite]: 
+* [Capitol Hill Abode]: 
+* [Chinatown-International Room]: 
+* [SoDo Shared Space]: 
+* [Eastlake Flat]: 
+
 
 
 ***
 
 ## GIFs
 _The all important_ 
-* https://frasiergifs.tumblr.com/
-* https://www.tumbex.com/taintmansion.tumblr/posts?tag=frasier
+* [frasiergifs](https://frasiergifs.tumblr.com/): primary source for Frasier GIFs
+* [taintmansion](https://www.tumbex.com/taintmansion.tumblr/posts?tag=frasier): secondary source for Frasier GIFs
