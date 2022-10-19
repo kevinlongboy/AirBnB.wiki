@@ -37,8 +37,8 @@ _Frasier IRL_
 * [Joesph Arnold Lofts](https://thejoeseattle.com/): visit Daphne's Belltown Loft
 * [Broadstone Vin](https://broadstonevin.com/): visit Roz's Ballard Apartment
 * [1541 Grand Ave, via Zillow](https://www.zillow.com/homedetails/1541-Grand-Ave-Seattle-WA-98122/48957335_zpid/): Visit Martin's Madrona House
-* [Marriott](https://www.marriott.com/en-us/hotels/seacd-courtyard-seattle-downtown-lake-union/overview/): Visit Lilith's South Lake Union Suite
-* [801 2nd Avenue N via Trulia](https://www.trulia.com/p/wa/seattle/801-2nd-ave-n-400-seattle-wa-98109--2578025110): Visit Gil's Capitol Hill Abode
+* [Courtyard Seattle by Marriott](https://www.marriott.com/en-us/hotels/seacd-courtyard-seattle-downtown-lake-union/overview/): Visit Lilith's South Lake Union Suite
+* [801 2nd Avenue N, via Trulia](https://www.trulia.com/p/wa/seattle/801-2nd-ave-n-400-seattle-wa-98109--2578025110): Visit Gil's Capitol Hill Abode
 * [Sentral](https://sentral.com/seattle/first-hill?utm_source=costar&utm_medium=ILS&utm_campaign=first-hill): Visit Noel's Chinatown-International Room
 * [Bell Jackson Street](https://www.belljacksonstreet.com/): Visit Bulldog's SoDo Shared Space
 * [2371 Franklin, via ApartmentHomeLiving](https://www.apartmenthomeliving.com/apartment-finder/2371-Franklin-Seattle-WA-98102-1925186): Visit Gertrude's Eastlake Flat
