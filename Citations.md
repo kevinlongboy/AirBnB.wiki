@@ -16,7 +16,7 @@ _A special thanks and shoutout to those who made CraneBnB what it is today 🥲_
 _It's not who you know_
 * [Urbane](https://mapurbane.tumblr.com/): insightful maps of major cities, from a local's perspective
 * [Flavio Copes](https://flaviocopes.com/express-validate-input/): a helpful guide used to navigate the express-validator middleware
-* [Manchester Evening News](https://www.manchestereveningnews.co.uk/news/greater-manchester-news/mancunian-sayings-guide-common-words-6465030): _Mint_ guide to Mancunian slang
+* [Manchester Evening News](https://www.manchestereveningnews.co.uk/news/greater-manchester-news/mancunian-sayings-guide-common-words-6465030): a _mint_ guide to Mancunian slang
 
 
 ***
