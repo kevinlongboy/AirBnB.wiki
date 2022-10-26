@@ -72,7 +72,7 @@ _There's no "I" in code_
 * [Sherry](https://www.linkedin.com/in/xiaozhuyu/)
 ### Cohort Mates
 * [Brad](https://github.com/DairyDuke)
-*[Chris](https://github.com/cpannella)
+* [Chris](https://github.com/cpannella)
 * [Eliza](https://github.com/elizawimberly)
 * [John](https://github.com/JohnCarrera)
 * [Gary](https://github.com/garydsong)
