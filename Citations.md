@@ -8,6 +8,7 @@ _Those who made CraneBnB what it is today 🥲_
 2. [Tools](https://github.com/kevinlongboy/AirBnB/wiki/Citations#tools)
 3. [Spots](https://github.com/kevinlongboy/AirBnB/wiki/Citations#spots)
 3. [GIFs](https://github.com/kevinlongboy/AirBnB/wiki/Citations#gifs)
+4. [Special Thanks](https://github.com/kevinlongboy/AirBnB/wiki/Citations#special-thanks)
 
 
 *** 
