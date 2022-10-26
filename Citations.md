@@ -61,7 +61,7 @@ _The all important_
 
 ## Special Thanks
 _There's no "I" in code_
-### App Academy Instructors
+### Mentors
 * [Dan](https://github.com/flow-state-15)
 * [Daniel C.](https://github.com/bongochin)
 * [Daniel F.](https://github.com/dnlflores)
@@ -70,7 +70,7 @@ _There's no "I" in code_
 * [Olivia](https://github.com/oliviabir)
 * [Rawaha](https://github.com/RawaMem)
 * [Sherry](https://www.linkedin.com/in/xiaozhuyu/)
-### Cohort Mates
+### Colleagues
 * [Brad](https://github.com/DairyDuke)
 * [Chris](https://github.com/cpannella)
 * [Eliza](https://github.com/elizawimberly)
