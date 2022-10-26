@@ -1,4 +1,4 @@
-_A special thanks and shoutout to those who made CraneBnB what it is today 🥲_
+_Those who made CraneBnB what it is today 🥲_
 
 
 ***
@@ -54,3 +54,27 @@ _Frasier IRL_
 _The all important_ 
 * [frasiergifs](https://frasiergifs.tumblr.com/): primary source for Frasier GIFs
 * [taintmansion](https://www.tumbex.com/taintmansion.tumblr/posts?tag=frasier): secondary source for Frasier GIFs
+
+
+***
+
+## Special Thanks
+_There's no "I" in code_
+### App Academy Instructors
+* [Dan](https://github.com/flow-state-15)
+* [Daniel F.](https://github.com/dnlflores)
+* [Daniel C.](https://github.com/bongochin)
+* [David](https://github.com/9ziggy9)
+* [Nate](https://github.com/ta-cos)
+* [Olivia](https://github.com/oliviabir)
+* [Rawaha](https://github.com/RawaMem)
+* [Sherry](https://www.linkedin.com/in/xiaozhuyu/)
+### Cohort Mates
+* [Brad](https://github.com/DairyDuke)
+* [Eliza](https://github.com/elizawimberly)
+* [John](https://github.com/JohnCarrera)
+* [Gary](https://github.com/garydsong)
+* [Maliha](https://github.com/maliha-omair)
+* [Mo](https://github.com/MEven44)
+* [Thenu](https://github.com/thenunachi)
+* [Yibo](https://github.com/GUOYIBO)
