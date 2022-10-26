@@ -63,8 +63,8 @@ _The all important_
 _There's no "I" in code_
 ### App Academy Instructors
 * [Dan](https://github.com/flow-state-15)
-* [Daniel F.](https://github.com/dnlflores)
 * [Daniel C.](https://github.com/bongochin)
+* [Daniel F.](https://github.com/dnlflores)
 * [David](https://github.com/9ziggy9)
 * [Nate](https://github.com/ta-cos)
 * [Olivia](https://github.com/oliviabir)
