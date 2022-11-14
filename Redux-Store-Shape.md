@@ -5,142 +5,140 @@ _Pseudo code for the Redux store state._
 
 ```js
 
-store = {
+const store = {
 
     // Slice 1
-    "session":    {
+    session: {
 
         // Branch A
-        "user":   {
-            "id": ...
-            "firstName": ...
-            "email": ...
-            "username": ...
-            "token": ...
+        user: {
+            id: Number,
+            firstName: String,
+            email: String,
+            username: String,
+            token: String,
         }
-
-    }
+    },
 
     // Slice 2
-    "spots":  {
+    spots: {
 
         // Branch A
-        "allSpots":   {
-            // normalized objects
-            [spotId]:   {
-                "id": ...
-                "ownerId": ...
-                "address": ...
-                "city": ...
-                "state": ...
-                "country": ...
-                "lat": ...
-                "lng": ...
-                "name": ...
-                "description": ...
-                "price": ...
-                "createdAt": ...
-                "updatedAt": ...
-                "avgRating": ...
-                "previewImage": ..
+        // normalized objects
+        allSpots: {
+            [spotId]: {
+                id: Number,
+                ownerId: Number,
+                address: String,
+                city: String,
+                state: String,
+                country: String,
+                lat: Number,
+                lng: Number,
+                name: String,
+                description: String,
+                price: Number,
+                createdAt: String,
+                updatedAt: String,
+                avgRating: Number,
+                previewImage: String,
             },
-        }
+        },
 
         // Branch B
-        "singleSpotDetails":  {
-            "id": ...
-            "ownerId": ...
-            "address": ...
-            "city": ...
-            "state": ...
-            "country": ...
-            "lat": ...
-            "lng": ...
-            "name": ...
-            "description": ...
-            "price": ...
-            "createdAt": ...
-            "updatedAt": ...
-            "numReviews": ...
-            "avgStarRating": ...
-            "SpotImages":   [
+        singleSpotDetails: {
+            id: Number,
+            ownerId: Number,
+            address: String,
+            city: String,
+            state: String,
+            country: String,
+            lat: Number,
+            lng: Number,
+            name: String,
+            description: String,
+            price: Number,
+            createdAt: String,
+            updatedAt: String,
+            numReviews: Number,
+            avgStarRating: Number,
+            SpotImages: [
                 {
-                    "id": ...
-                    "url": ...
-                    "preview": ...
+                    id: Number,
+                    url: String,
+                    preview: Boolean,
                 },
             ],
-            "Owner": {
-                "id": ...
-                "firstName": ...
-                "lastName": ...
-            }
-        }
+            Owner: {
+                id: Number,
+                firstName: String,
+                lastName: String,
+            },
+        },
 
         // Branch C
-        "singleSpotReviews":  {
-            // normalized objects
+        // normalized object
+        singleSpotReviews: {
             [reviewId]: {
-                "id": ...
-                "userId": ...
-                "spotId": ...
-                "review": ...
-                "stars": ...
-                "createdAt": ...
-                "updatedAt": ...
-                "User": {
-                    "id": ...
-                    "firstName": ...
-                    "lastName": ...
-                }
-                "ReviewImages": [
+                id: Number,
+                userId: Number,
+                spotId: Number,
+                review: String,
+                stars: Number,
+                createdAt: String,
+                updatedAt: String,
+                User: {
+                    id: Number,
+                    firstName: String,
+                    lastName: String,
+                },
+                ReviewImages: [
                     {
-                        "id": ...
-                        "url": ...
-                    }
-                ]
+                        id: Number,
+                        url: String,
+                    },
+                ],
             },
-        }
-
-    }
+        },
+    },
 
     // Slice 3
-    "reviews":    {
-        // normalized objects
+    // normalized object
+    reviews: {
         [reviewId]: {
-            "id": ...
-            "userId": ...
-            "spotId": ...
-            "review": ...
-            "stars": ...
-            "createdAt": ...
-            "updatedAt": ...
-            "User": {
-                "id": ...
-                "firstName": ...
-                "lastName": ...
-            }
-            "Spot": {
-                "id": ...
-                "ownerId": ...
-                "address": ...
-                "city": ...
-                "state": ...
-                "country": ...
-                "lat": ...
-                "lng": ...
-                "name": ...
-                "price": ...
-                "previewImage": ...
-            }
-            "ReviewImages": [
+            id: Number,
+            userId: Number,
+            spotId: Number,
+            review: String,
+            stars: Number,
+            createdAt: String,
+            updatedAt: String,
+            User: {
+                id: Number,
+                firstName: String,
+                lastName: String,
+            },
+            Spot: {
+                id: Number,
+                ownerId: Number,
+                address: String,
+                city: String,
+                state: String,
+                country: String,
+                lat: Number,
+                lng: Number,
+                name: String,
+                price: Number,
+                previewImage: String,
+            },
+            ReviewImages: [
                 {
-                    "id": ...
-                    "url: ...
+                    id: Number,
+                    url: String,
                 },
-            ]
+            ],
         },
-    }
-}
+    },
+};
 
 ```
