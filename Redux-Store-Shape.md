@@ -1,6 +1,6 @@
 _Pseudo code for the Redux store state._
 
-
+![](assets/logo/CraneBnB-logo-large.png)
 ***
 
 ```js
