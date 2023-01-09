@@ -40,7 +40,7 @@ _Werk_
 _Frasier IRL_
 * [Olson Kundig Architecture](https://olsonkundig.com/projects/queen-anne-house/): visit Frasier's _Queen Anne Condo_
 * [1632 77th Ave, via Redfin](https://www.redfin.com/WA/Medina/1632-77th-Ave-NE-98039/home/252681): visit Niles' _Medina Mansion_
-* [Joesph Arnold Lofts](https://thejoeseattle.com/): visit Daphne's _Belltown Loft_
+* [Arrivé](https://www.arriveseattle.com): visit Daphne's _Belltown Loft_
 * [Broadstone Vin](https://broadstonevin.com/): visit _Roz's Ballard Apartment_
 * [1541 Grand Ave, via Zillow](https://www.zillow.com/homedetails/1541-Grand-Ave-Seattle-WA-98122/48957335_zpid/): visit Martin's _Madrona House_
 * [Courtyard Seattle by Marriott](https://www.marriott.com/en-us/hotels/seacd-courtyard-seattle-downtown-lake-union/overview/): visit Lilith's _South Lake Union Suite_
