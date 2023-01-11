@@ -7,6 +7,7 @@ _Pseudo code for the Redux store state._
 
 const store = {
 
+
     // Slice 1
     session: {
 
@@ -19,6 +20,7 @@ const store = {
             token: String,
         }
     },
+
 
     // Slice 2
     spots: {
@@ -102,6 +104,7 @@ const store = {
         },
     },
 
+
     // Slice 3
     // normalized object
     reviews: {
@@ -137,6 +140,70 @@ const store = {
                     url: String,
                 },
             ],
+        },
+    },
+
+
+    // Slice 4
+    bookings: {
+
+        // Branch A
+        // normalized object
+        userBookings: {
+            [bookingId]: {
+                id: Number,
+                spotId: Number,
+                Spot: {
+                    id: Number,
+                    ownerId: Number,
+                    address: String,
+                    city: String,
+                    state: String,
+                    country: String,
+                    lat: Number,
+                    lng: Number,
+                    name: String,
+                    price: Number,
+                    previewImage: String,
+                },
+                userId: Number,
+                startDate: String,
+                endDate: String,
+                createdAt: String,
+                updatedAt: String,
+            },
+        },
+
+        // Branch B
+        // normalized object
+        spotReservations: {
+            [bookingId]: {
+                id: Number,
+                spotId: Number,
+                Spot: {
+                    id: Number,
+                    ownerId: Number,
+                    address: String,
+                    city: String,
+                    state: String,
+                    country: String,
+                    lat: Number,
+                    lng: Number,
+                    name: String,
+                    price: Number,
+                    previewImage: String,
+                },
+                userId: Number,
+                User: {
+                    id: Number,
+                    firstName: String,
+                    lastName: String,
+                },
+                startDate: String,
+                endDate: String,
+                createdAt: String,
+                updatedAt: String,
+            }
         },
     },
 };
