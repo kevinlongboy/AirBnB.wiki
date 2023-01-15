@@ -144,7 +144,7 @@ const store = {
     },
 
 
-    // Slice 4
+   // Slice 4
     bookings: {
 
         // Branch A
@@ -176,6 +176,40 @@ const store = {
 
         // Branch B
         // normalized object
+        userReservations: {
+            [spotId]: {
+                id: Number,
+                ownerId: Number,
+                address: String,
+                city: String,
+                state: String,
+                country: String,
+                lat: Number,
+                lng: Number,
+                name: String,
+                price: Number,
+                previewImage: String,
+                // normalized object
+                Reservations: {
+                    [bookingId]: {
+                        id: Number,
+                        spotId: Number,
+                        userId: Number,
+                        User: {
+                            id: Number,
+                            firstName: String,
+                            lastName: String,
+                        },
+                        startDate: String,
+                        endDate: String,
+                        createdAt: String,
+                        updatedAt: String,
+                    },
+                },
+            },
+
+        // Branch C
+        // normalized object
         spotReservations: {
             [bookingId]: {
                 id: Number,
@@ -183,6 +217,7 @@ const store = {
                 Spot: {
                     id: Number,
                     ownerId: Number,
+                    ownerName: String,
                     address: String,
                     city: String,
                     state: String,
