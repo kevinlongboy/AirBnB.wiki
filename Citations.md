@@ -48,6 +48,7 @@ _Frasier IRL_
 * [Sentral](https://sentral.com/seattle/first-hill?utm_source=costar&utm_medium=ILS&utm_campaign=first-hill): visit Noel's _Chinatown-International Room_
 * [Bell Jackson Street](https://www.belljacksonstreet.com/): visit Bulldog's _SoDo Shared Space_
 * [2371 Franklin, via ApartmentHomeLiving](https://www.apartmenthomeliving.com/apartment-finder/2371-Franklin-Seattle-WA-98102-1925186): visit Gertrude's _Eastlake Flat_
+* [West Edge](https://weseattle.com): visit Kenny's _Leschi In-Law Unit_
 * [The Goodwin](https://www.thegoodwinseattle.com/seattle/the-goodwin/photos/): visit Sherry's _Magnolia Townhouse_
 * [3267 Evergreen Point Rd, via Redfin](https://www.redfin.com/WA/Medina/3267-Evergreen-Point-Rd-98039/home/145708947): visit Maris' 
 _Roosevelt Estate_
