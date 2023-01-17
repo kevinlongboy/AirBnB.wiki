@@ -84,6 +84,7 @@ _There's no "I" in code_
 * [Gary](https://github.com/garydsong)
 * [John](https://github.com/JohnCarrera)
 * [Maliha](https://github.com/maliha-omair)
+* [Matt](https://www.linkedin.com/in/matthew-hutter-2a6620173)
 * [Mo](https://github.com/MEven44)
 * [Thenu](https://github.com/thenunachi)
 * [Yibo](https://github.com/GUOYIBO)
